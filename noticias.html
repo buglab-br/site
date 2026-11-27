@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notícias · BugLab</title>
+<meta name="description" content="O BugLab é um laboratório de entomologia em Joinville (SC) que estuda Aedes, maruim, mosquito-palha e borrachudo em todas as fases de vida, do ovo ao adulto.">
+<meta name="robots" content="noindex"><!-- prévia: remover ao publicar -->
+<meta property="og:title" content="BugLab · Pesquisa que protege">
+<meta property="og:description" content="Laboratório de entomologia em Joinville (SC): Aedes, maruim, mosquito-palha e borrachudo em todas as fases de vida.">
+<meta property="og:image" content="https://www.buglab.com.br/img/buglab-logo.png">
+<link rel="canonical" href="https://www.buglab.com.br/noticias.html">
+<meta property="og:url" content="https://www.buglab.com.br/noticias.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="preview-bar" role="note"><div class="wrap"><strong>Prévia para aprovação.</strong> Itens com o selo <span class="pend">pendente</span> dependem de informação ou de arquivo do BugLab.</div></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="BugLab, página inicial">
+      <img src="img/buglab-simbolo.png" alt="" width="44" height="42">
+      <span><span class="wordmark"><b>BUG</b><i>lab</i></span><small>Laboratório de entomologia</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="index.html#laboratorio">O laboratório</a>
+      <a href="index.html#estudamos">O que estudamos</a>
+      <a href="noticias.html" aria-current="page">Notícias</a>
+      <a href="index.html#plataforma">Plataforma</a>
+      <a href="index.html#contato">Contato</a>
+      <a class="btn btn-ghost btn-sm" href="plataforma/">Acesso da equipe</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Notícias e blog</p>
+      <h1>Notícias</h1>
+      <p class="lead" style="margin-top:20px">Explicadores, notícias e bastidores do BugLab, com as fontes indicadas no próprio texto.</p>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="list">
+      <a class="row" href="index.html#noticias">
+        <div class="fig"><img src="img/ms-svsa_ilustracao-culicoides-paraensis_1280x590.jpg" alt="Ilustração científica do maruim visto de lado: inseto pequeno de olhos escuros, asas transparentes com manchas e pernas com faixas claras." width="1280" height="590"></div>
+        <div>
+          <div class="meta"><span class="tag">Insetos de importância em saúde</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
+          <h2>Maruim não é Aedes: como reconhecer o inseto ligado à febre do Oropouche</h2>
+          <p>Bem menor que o mosquito da dengue e com asas pintadas, o <i>Culicoides paraensis</i> se cria em matéria vegetal úmida e pede cuidados de prevenção próprios.</p>
+          <span class="credit">Ilustração: Ademildo Mendes/SVSA/Ministério da Saúde (CC BY-ND 3.0)</span>
+        </div>
+      </a>
+      <div class="empty">
+        <h3>Próximas matérias</h3>
+        <p>As novas matérias da redação entram aqui conforme forem aprovadas e publicadas. A página da matéria completa (com fontes clicáveis) é o próximo modelo a montar.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html" aria-label="BugLab, página inicial"><img src="img/buglab-simbolo.png" alt="" width="44" height="42"><span class="wordmark"><b>BUG</b><i>lab</i></span></a>
+      <small>Laboratório de entomologia em Joinville (SC). Univille e Nório Nanotecnologia. © 2026 BugLab.</small>
+    </div>
+    <nav aria-label="Rodapé">
+      <a href="index.html#laboratorio">O laboratório</a>
+      <a href="index.html#estudamos">O que estudamos</a>
+      <a href="noticias.html">Notícias</a>
+      <a href="index.html#plataforma">Plataforma</a>
+      <a href="index.html#contato">Contato</a>
+      <a href="plataforma/">Acesso da equipe</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  const b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+  b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Fechar':'Menu';});
+  m.addEventListener('click',e=>{if(e.target.closest('a')&&m.classList.contains('open')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';}});
+</script>
+</body>
+</html>

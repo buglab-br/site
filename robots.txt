@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /plataforma/
+
+Sitemap: https://www.buglab.com.br/sitemap.xml
