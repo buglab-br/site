@@ -309,7 +309,7 @@ h3{font-weight:700;font-size:21px;line-height:1.2}
   .band .wrap,.contact .wrap{padding-top:var(--s8);padding-bottom:var(--s8)}
   .facade-img{aspect-ratio:16/9}
 }
-@media (max-width:1000px){
+@media (max-width:1100px){
   .menu-btn{display:inline-flex;align-items:center}
   .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:var(--s3) var(--gut) var(--s5);gap:2px}
   .nav.open{display:flex}
@@ -363,7 +363,7 @@ h3{font-weight:700;font-size:21px;line-height:1.2}
 .theme-btn .i-sun{display:none}
 :root[data-theme="dark"] .theme-btn .i-sun{display:block}
 :root[data-theme="dark"] .theme-btn .i-moon{display:none}
-@media (max-width:1000px){.top .menu-btn{margin-left:auto}.theme-btn{order:3}}
+@media (max-width:1100px){.top .menu-btn{margin-left:auto}.theme-btn{order:3}}
 
 /* notícias: quatro cartões */
 .news.news-4{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -564,3 +564,8 @@ h2{font-size:clamp(30px,min(3.6vw,7.2vh),52px)}
 .page-head .eyebrow{grid-column:1/-1}
 .page-head .lead{margin:0 0 .4em!important;max-width:44ch}
 @media (max-width:899px){.page-head .wrap{grid-template-columns:1fr}.page-head .lead{margin:var(--s4) 0 0!important}}
+/* menu com 6 atalhos: sem quebra de linha; compacta entre 1001 e 1279 px */
+.nav a{white-space:nowrap}
+@media (min-width:1101px) and (max-width:1279px){.nav{gap:0}.nav a{font-size:14px;padding:10px 9px}.nav .btn{margin-left:var(--s2)}}
+.top .brand small{white-space:nowrap}
+@media (min-width:1101px) and (max-width:1219px){.top .brand small{display:none}}
