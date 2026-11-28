@@ -659,3 +659,13 @@ h2{font-size:clamp(30px,min(3.6vw,7.2vh),52px)}
 @media (max-width:620px){.f-row.two,.checks{grid-template-columns:1fr}}
 .apply-steps li{display:block;position:relative;padding-left:40px}
 .apply-steps li::before{position:absolute;left:0;top:2px}
+/* Contato: formulário simples (Início) */
+.contact-form{--err:var(--danger);margin-top:var(--s6);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,2.6vw,32px)}
+:root[data-theme="dark"] .contact-form{--err:#ff8f80}
+.contact-form .f-row:last-of-type{margin-bottom:var(--s5)}
+.contact-form .f input,.contact-form .f select,.contact-form .f textarea{background:var(--bg)}
+.contact-form .f textarea{min-height:130px}
+.contact-form .f-done{margin-top:var(--s5)}
+.channels address{font-style:normal;line-height:1.55}
+@media (max-width:1100px) and (min-width:621px){.contact-form .f-row.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.contact .channels{align-self:start;align-content:start}

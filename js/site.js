@@ -85,3 +85,24 @@ f.addEventListener('submit',e=>{e.preventDefault();const bad=[];
 done.querySelector('[data-copy]').addEventListener('click',async()=>{const st=done.querySelector('.copied'),t=`Para: ${TO}\n\n`+body();
   try{await navigator.clipboard.writeText(t);st.textContent='Candidatura copiada. Cole no seu e-mail e envie para '+TO+'.';}catch(_){st.textContent='Não foi possível copiar automaticamente. Selecione o texto do formulário e envie para '+TO+'.';}});
 })();
+
+// Contato (Início): formulário simples que monta o e-mail para contato@buglab.com.br
+(()=>{const f=document.getElementById('form-contato');if(!f)return;
+const TO='contato@buglab.com.br',box=f.querySelector('.f-errors'),done=f.querySelector('.f-done');
+const fields=[...f.querySelectorAll('input,select,textarea')];
+const nameOf=el=>{const l=f.querySelector(`label[for="${el.id}"]`);return (l?l.childNodes[0].textContent:el.name).trim();};
+const msg=el=>{const v=el.validity;if(v.valueMissing)return 'Preencha este campo.';if(v.typeMismatch)return 'Informe um e-mail válido.';
+  if(v.tooShort)return `Escreva pelo menos ${el.minLength} caracteres.`;return 'Confira este campo.';};
+const setErr=(el,t)=>{let e=document.getElementById(el.id+'-err');
+  if(!t){el.removeAttribute('aria-invalid');if(e){e.remove();el.removeAttribute('aria-describedby');}return;}
+  el.setAttribute('aria-invalid','true');if(!e){e=document.createElement('small');e.className='err';e.id=el.id+'-err';el.closest('.f').appendChild(e);el.setAttribute('aria-describedby',e.id);}e.textContent=t;};
+fields.forEach(el=>el.addEventListener('blur',()=>{if(el.value)setErr(el,el.checkValidity()?'':msg(el));}));
+f.addEventListener('submit',e=>{e.preventDefault();const bad=[];
+  fields.forEach(el=>{const ok=el.checkValidity();setErr(el,ok?'':msg(el));if(!ok)bad.push([el.id,nameOf(el)]);});
+  if(bad.length){box.hidden=false;box.innerHTML='<p>Revise antes de enviar:</p><ul>'+bad.map(([id,t])=>`<li><a href="#${id}">${t}</a></li>`).join('')+'</ul>';
+    box.querySelectorAll('a').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();document.getElementById(a.hash.slice(1)).focus();}));box.focus();return;}
+  box.hidden=true;const g=id=>f.querySelector(id).value.trim();
+  const body=fields.filter(el=>el.value.trim()&&el.id!=='c-msg').map(el=>`${el.name}: ${el.value.trim()}`).concat(['','Mensagem:',g('#c-msg'),'','Enviado pelo formulário de contato de www.buglab.com.br.']).join('\n');
+  const href=`mailto:${TO}?subject=${encodeURIComponent(`${g('#c-assunto')} · ${g('#c-nome')}`)}&body=${encodeURIComponent(body)}`;
+  done.querySelector('[data-mailto]').href=href;done.hidden=false;window.location.href=href;done.focus();});
+})();
