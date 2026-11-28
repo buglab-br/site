@@ -338,7 +338,7 @@ h3{font-weight:700;font-size:21px;line-height:1.2}
 }
 
 /* Tema escuro: tokens OFICIAIS do DS buglab (escuro, v1.0.0). --green-deep claro para títulos e --green-night da faixa: PROPOSTOS. */
-/* Tema escuro, escolhido pelo botão do cabeçalho (data-theme no <html>; padrão = preferência do sistema) */
+/* Tema escuro, escolhido pelo botão do cabeçalho (data-theme no <html>; padrão = claro; a escolha vale durante a visita) */
 :root[data-theme="dark"]{--bg:#121813; --surface:#19211b; --sunk:#151c16; --line:#2b362d; --line-strong:#3d4b40;
     --fg:#e4ebe4; --muted:#9aaa9d; --accent:#5fb877; --accent-ink:#0d1a10; --accent-soft:#1f3326;
     --warn:#e39a55; --warn-soft:#33261a;
@@ -355,24 +355,6 @@ h3{font-weight:700;font-size:21px;line-height:1.2}
 /* Faixa de parceiros branca também no escuro: logos sempre nas cores reais */
 :root[data-theme="dark"] .partners{background:#ffffff;border-bottom:0}
 :root[data-theme="dark"] .partners .p-label{color:#5b6a5e}
-/* sem JS: segue o sistema */
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme]){--bg:#121813; --surface:#19211b; --sunk:#151c16; --line:#2b362d; --line-strong:#3d4b40;
-    --fg:#e4ebe4; --muted:#9aaa9d; --accent:#5fb877; --accent-ink:#0d1a10; --accent-soft:#1f3326;
-    --warn:#e39a55; --warn-soft:#33261a;
-    --green-deep:#8fd0a3; --green-night:#17452b; --on-deep:#ffffff; --on-deep-muted:#cfe3d4;
-    color-scheme:dark;}
-  :root:not([data-theme]) .preview-bar{color:var(--warn);border-bottom-color:var(--line)}
-  :root:not([data-theme]) .pend{color:var(--warn);border-color:#7a5330}
-  :root:not([data-theme]) .btn-primary:hover{background:#7cc892;color:var(--accent-ink)}
-  :root:not([data-theme]) .band{background:var(--green-night)}
-  :root:not([data-theme]) .hero::before{opacity:.35}
-  :root:not([data-theme]) .specimen,:root:not([data-theme]) .sp:hover,:root:not([data-theme]) .card:hover{box-shadow:0 30px 60px -36px rgba(0,0,0,.8)}
-  :root:not([data-theme]) .app{box-shadow:0 40px 80px -40px rgba(0,0,0,.85);border-color:var(--line-strong)}
-  :root:not([data-theme]) .top.scrolled{box-shadow:0 6px 24px -18px rgba(0,0,0,.8)}
-  :root:not([data-theme]) .partners{background:#ffffff;border-bottom:0}
-  :root:not([data-theme]) .partners .p-label{color:#5b6a5e}
-}
 
 /* botão de tema */
 .theme-btn{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--fg);cursor:pointer;transition:border-color .2s,color .2s,background .2s}
