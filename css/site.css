@@ -238,8 +238,8 @@ h3{font-weight:700;font-size:21px;line-height:1.2}
   .btn-primary:hover{background:#7cc892;color:var(--accent-ink)}
   .band{background:var(--green-night)}
   .shot{box-shadow:0 12px 32px -12px rgba(0,0,0,.6)}
-  .partners{background:var(--green-night);border-bottom:0;padding-top:var(--s6)}
-  .p-label{color:var(--on-deep-muted)}
-  .partners img:not(.lg-scti){filter:brightness(0) invert(1)} /* SCTI usa arquivo branco próprio (bandeira vazada) */
+  /* Faixa de parceiros branca também no escuro: logos sempre nas cores reais */
+  .partners{background:#ffffff;border-bottom:0;padding-top:var(--s6)}
+  .partners .p-label{color:#5b6a5e}
 }
 @media (max-width:520px){.lg-fapesc{height:44px}.lg-norio{height:28px}.lg-univille{height:26px}.lg-scti{height:32px}.lg-dive{height:38px}.lg-fiocruz{height:24px}}
