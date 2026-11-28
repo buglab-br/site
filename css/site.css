@@ -532,3 +532,35 @@ a.fn:hover{text-decoration:underline}
   .hero-vid-ui{top:12px;bottom:auto;right:12px}
   .hero-vid-cap{display:none}
 }
+
+/* ===== v0.3 · ritmo vertical e enquadramento (28/11/2026) =====
+   Espaços das seções passam a depender da altura da tela (vh), com teto; títulos têm teto por altura;
+   âncoras do menu param com o título logo abaixo do cabeçalho fixo, sem cortar o conteúdo. */
+:root{--top-h:72px;--sec-y:clamp(48px,9vh,96px);--head-gap:clamp(24px,4vh,40px)}
+html{scroll-padding-top:0}
+[id]{scroll-margin-top:calc(var(--top-h) + 16px)}
+.sec[id],.press-sec[id],.contact[id],.hero[id]{scroll-margin-top:calc(var(--top-h) - var(--sec-y) + 20px)}
+.sec{padding:var(--sec-y) 0}
+.press-sec{padding:var(--sec-y) 0}
+.cycle-strip{padding:0 0 var(--sec-y)}
+.band .wrap,.contact .wrap{padding-top:var(--sec-y);padding-bottom:var(--sec-y)}
+.sec-head{gap:var(--s6);margin-bottom:var(--head-gap)}
+.sec-head h2{max-width:22ch}
+h2{font-size:clamp(30px,min(3.6vw,7.2vh),52px)}
+.display{font-size:clamp(46px,min(8vw,14.5vh),124px)}
+.band .stat-n{font-size:clamp(72px,min(11vw,21vh),168px)}
+.band-quote{font-size:clamp(28px,min(3.6vw,7vh),52px)}
+.hero{padding:clamp(28px,5vh,64px) 0}
+.hero-video{min-height:clamp(520px,calc(100svh - var(--top-h)),820px)}
+.hero .lead{margin:clamp(14px,2.4vh,24px) 0 clamp(18px,3vh,32px)}
+.hero-place{margin-top:clamp(16px,3vh,32px)}
+.page-head{padding:clamp(28px,6vh,64px) 0 clamp(24px,4vh,44px)}
+.page-head h1{font-size:clamp(42px,min(6.2vw,12vh),92px)}
+.page-head .lead{margin-top:clamp(10px,2vh,18px)}
+.contact h2{max-width:16ch}
+.channels div{padding:clamp(14px,2.4vh,22px) 0}
+@media (max-width:899px){:root{--sec-y:clamp(44px,7vh,72px)}.sec-head{gap:var(--s4)}}
+.page-head .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,96px);align-items:end}
+.page-head .eyebrow{grid-column:1/-1}
+.page-head .lead{margin:0 0 .4em!important;max-width:44ch}
+@media (max-width:899px){.page-head .wrap{grid-template-columns:1fr}.page-head .lead{margin:var(--s4) 0 0!important}}
