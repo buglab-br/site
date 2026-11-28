@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/site.css?v=1.2">
+<link rel="stylesheet" href="../css/site.css?v=1.4">
 <script>(function(){var d=document.documentElement,t;d.classList.add('js');try{t=sessionStorage.getItem('buglab-tema')}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
 </head>
 <body>
@@ -36,9 +36,21 @@
       <a href="../quem-somos.html">Quem somos</a>
       <a href="../index.html#estudamos">O que estudamos</a>
       <a href="../index.html#laboratorio">O laboratório</a>
-      <a href="../noticias.html" aria-current="page">Notícias</a>
-      <a href="../index.html#imprensa">Na imprensa</a>
-      <a href="../index.html#contato">Contato</a>
+      <div class="nav-group">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="sub-conteudos">Conteúdos <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+        <div class="nav-sub" id="sub-conteudos">
+          <a href="../noticias.html" aria-current="page"><span>Notícias</span><small>O que acontece no laboratório</small></a>
+          <a href="../index.html#imprensa"><span>Na imprensa</span><small>O BugLab em outras publicações</small></a>
+          <a href="../artigos.html"><span>Artigos</span><small>Explicadores sobre os insetos</small></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="sub-contato">Contato <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+        <div class="nav-sub" id="sub-contato">
+          <a href="../index.html#contato"><span>Fale conosco</span><small>Ensaios, parcerias e dúvidas</small></a>
+          <a href="../trabalhe-conosco.html"><span>Trabalhe conosco</span><small>Inscrição de pesquisadores</small></a>
+        </div>
+      </div>
       <a class="btn btn-ghost btn-sm" href="https://buglab-adm.web.app/#dashboard" target="_blank" rel="noopener">Acesso da equipe</a>
     </nav>
     <button class="theme-btn" type="button" aria-pressed="false" aria-label="Tema escuro" title="Alternar tema claro e escuro">
@@ -92,7 +104,7 @@
 <h2 id="por-que-isso-importa-para-santa-catarina">Por que isso importa para Santa Catarina</h2>
 <p>O BugLab faz parte de um esforço maior do estado. Em julho de 2024, o Governo de Santa Catarina anunciou R$ 12 milhões para estudos sobre o maruim e o <em>Aedes aegypti</em>, divididos em três editais da Fapesc. Dois deles tratam do maruim, e o edital 37/2024, de R$ 6 milhões, foi dedicado ao <em>Aedes aegypti</em> e às doenças que ele transmite <a class="fn" href="#ref-5" aria-label="Referência 5">[5]</a>.</p>
 <p>Joinville tem razões concretas para esse foco. Outro projeto da Univille financiado pelo mesmo edital investiga o aumento significativo dos casos de dengue na cidade entre 2020 e 2025 <a class="fn" href="#ref-1" aria-label="Referência 1">[1]</a>. Na mesma cerimônia, a universidade inaugurou o Mosquilab, um laboratório interativo de educação sanitária sobre o mosquito <a class="fn" href="#ref-1" aria-label="Referência 1">[1]</a>.</p>
-<p>Além do <em>Aedes aegypti</em>, o BugLab estuda outros insetos de importância em saúde: o maruim, o mosquito-palha e o borrachudo (veja os explicadores sobre <a href="aedes-aegypti-como-reconhecer.html">o Aedes</a>, <a href="maruim-nao-e-aedes-como-reconhecer.html">o maruim</a>, <a href="mosquito-palha-como-reconhecer.html">o mosquito-palha</a> e <a href="borrachudo-agua-corrente.html">o borrachudo</a>).</p>
+<p>Além do <em>Aedes aegypti</em>, o BugLab estuda outros insetos de importância em saúde: o maruim, o mosquito-palha e o borrachudo (veja os explicadores sobre <a href="../artigos/aedes-aegypti-como-reconhecer.html">o Aedes</a>, <a href="../artigos/maruim-nao-e-aedes-como-reconhecer.html">o maruim</a>, <a href="../artigos/mosquito-palha-como-reconhecer.html">o mosquito-palha</a> e <a href="../artigos/borrachudo-agua-corrente.html">o borrachudo</a>).</p>
 <p><strong>Transparência:</strong> a Nório Nanotecnologia, parceira do BugLab citada nesta matéria, tem vínculo com o autor do texto.</p>
         <section class="refs" id="fontes" aria-labelledby="h-fontes">
           <h2 id="h-fontes">Fontes e referências</h2>
@@ -117,30 +129,30 @@
 </article>
 <section class="related" aria-labelledby="h-rel">
   <div class="wrap">
-    <div class="sec-head"><div><p class="eyebrow">Continue lendo</p><h2 id="h-rel">Os insetos que estudamos</h2></div></div>
+    <div class="sec-head"><div><p class="eyebrow">Continue lendo</p><h2 id="h-rel">Artigos sobre os insetos</h2></div></div>
     <div class="news news-4">
-        <a class="card reveal" href="aedes-aegypti-como-reconhecer.html">
+        <a class="card reveal" href="../artigos/aedes-aegypti-como-reconhecer.html">
           <div class="fig"><img src="../img/insetos/aedes.jpg" alt="" width="1000" height="1000" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
           <div class="body">
             <div class="meta"><span class="tag">01 · Aedes</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
             <h3>Aedes aegypti: como reconhecer o mosquito da dengue e por que o ovo é a fase mais difícil de vencer</h3>
             <p>Marcas brancas, hábito doméstico e ovos que resistem meses no seco: o que saber para reconhecer o Aedes aegypti e cortar o ciclo no quintal.</p>
           </div>
-        </a><a class="card reveal" href="maruim-nao-e-aedes-como-reconhecer.html">
+        </a><a class="card reveal" href="../artigos/maruim-nao-e-aedes-como-reconhecer.html">
           <div class="fig"><img src="../img/insetos/maruim.jpg" alt="" width="1000" height="666" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
           <div class="body">
             <div class="meta"><span class="tag">02 · Maruim</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
             <h3>Maruim não é Aedes: como reconhecer o inseto ligado à febre do Oropouche</h3>
             <p>O maruim, principal transmissor do Oropouche, é um inseto de poucos milímetros que costuma ser confundido com o Aedes. Veja como diferenciá-los.</p>
           </div>
-        </a><a class="card reveal" href="mosquito-palha-como-reconhecer.html">
+        </a><a class="card reveal" href="../artigos/mosquito-palha-como-reconhecer.html">
           <div class="fig"><img src="../img/insetos/mosquito-palha.jpg" alt="" width="1000" height="1000" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
           <div class="body">
             <div class="meta"><span class="tag">03 · Mosquito-palha</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
             <h3>Mosquito-palha: como reconhecer o inseto que transmite as leishmanioses</h3>
             <p>Asa-dura, birigui, tatuquira: o mosquito-palha tem muitos nomes e transmite duas doenças diferentes. Veja como reconhecê-lo e onde ele se cria.</p>
           </div>
-        </a><a class="card reveal" href="borrachudo-agua-corrente.html">
+        </a><a class="card reveal" href="../artigos/borrachudo-agua-corrente.html">
           <div class="fig"><img src="../img/insetos/borrachudo.jpg" alt="" width="1000" height="1000" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
           <div class="body">
             <div class="meta"><span class="tag">04 · Borrachudo</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
@@ -184,8 +196,10 @@
       <a href="../index.html#laboratorio">O laboratório</a>
       <a href="../index.html#estudamos">O que estudamos</a>
       <a href="../noticias.html">Notícias</a>
+      <a href="../artigos.html">Artigos</a>
       <a href="../index.html#imprensa">Na imprensa</a>
       <a href="../index.html#contato">Contato</a>
+      <a href="../trabalhe-conosco.html">Trabalhe conosco</a>
       <a href="https://www.instagram.com/buglabsc/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://buglab-adm.web.app/#dashboard" target="_blank" rel="noopener">Acesso da equipe</a>
     </nav>
@@ -193,6 +207,6 @@
 </footer>
 
 
-<script src="../js/site.js?v=0.9" defer></script>
+<script src="../js/site.js?v=1.1" defer></script>
 </body>
 </html>

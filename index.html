@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=1.2">
+<link rel="stylesheet" href="css/site.css?v=1.4">
 <script>(function(){var d=document.documentElement,t;d.classList.add('js');try{t=sessionStorage.getItem('buglab-tema')}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
 </head>
 <body>
@@ -36,9 +36,21 @@
       <a href="quem-somos.html">Quem somos</a>
       <a href="#estudamos">O que estudamos</a>
       <a href="#laboratorio">O laboratório</a>
-      <a href="noticias.html">Notícias</a>
-      <a href="#imprensa">Na imprensa</a>
-      <a href="#contato">Contato</a>
+      <div class="nav-group">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="sub-conteudos">Conteúdos <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+        <div class="nav-sub" id="sub-conteudos">
+          <a href="noticias.html"><span>Notícias</span><small>O que acontece no laboratório</small></a>
+          <a href="#imprensa"><span>Na imprensa</span><small>O BugLab em outras publicações</small></a>
+          <a href="artigos.html"><span>Artigos</span><small>Explicadores sobre os insetos</small></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="sub-contato">Contato <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+        <div class="nav-sub" id="sub-contato">
+          <a href="#contato"><span>Fale conosco</span><small>Ensaios, parcerias e dúvidas</small></a>
+          <a href="trabalhe-conosco.html"><span>Trabalhe conosco</span><small>Inscrição de pesquisadores</small></a>
+        </div>
+      </div>
       <a class="btn btn-ghost btn-sm" href="https://buglab-adm.web.app/#dashboard" target="_blank" rel="noopener">Acesso da equipe</a>
     </nav>
     <button class="theme-btn" type="button" aria-pressed="false" aria-label="Tema escuro" title="Alternar tema claro e escuro">
@@ -117,7 +129,7 @@
             <span class="code">01 · Culicídeo</span>
             <h3>Aedes</h3>
             <span class="sci">Aedes aegypti</span>
-            <p class="rel">Mosquito da dengue, comum em recipientes com água parada nos quintais. <a href="noticias/aedes-aegypti-como-reconhecer.html">Como reconhecer</a></p>
+            <p class="rel">Mosquito da dengue, comum em recipientes com água parada nos quintais. <a href="artigos/aedes-aegypti-como-reconhecer.html">Como reconhecer</a></p>
           </div>
         </article>
         <article class="sp reveal" style="--d:.08s">
@@ -126,7 +138,7 @@
             <span class="code">02 · Ceratopogonídeo</span>
             <h3>Maruim</h3>
             <span class="sci">Culicoides paraensis</span>
-            <p class="rel">Principal transmissor da febre do Oropouche. <a href="noticias/maruim-nao-e-aedes-como-reconhecer.html">Como reconhecer</a></p>
+            <p class="rel">Principal transmissor da febre do Oropouche. <a href="artigos/maruim-nao-e-aedes-como-reconhecer.html">Como reconhecer</a></p>
           </div>
         </article>
         <article class="sp reveal" style="--d:.16s">
@@ -135,7 +147,7 @@
             <span class="code">03 · Flebotomíneo</span>
             <h3>Mosquito-palha</h3>
             <span class="sci">Phlebotominae</span>
-            <p class="rel">Transmite as leishmanioses e se cria em matéria orgânica úmida no solo. <a href="noticias/mosquito-palha-como-reconhecer.html">Como reconhecer</a></p>
+            <p class="rel">Transmite as leishmanioses e se cria em matéria orgânica úmida no solo. <a href="artigos/mosquito-palha-como-reconhecer.html">Como reconhecer</a></p>
           </div>
         </article>
         <article class="sp reveal" style="--d:.24s">
@@ -144,7 +156,7 @@
             <span class="code">04 · Simulídeo</span>
             <h3>Borrachudo</h3>
             <span class="sci">Simuliidae</span>
-            <p class="rel">As larvas vivem presas a pedras e folhas em água corrente. <a href="noticias/borrachudo-agua-corrente.html">Saiba mais</a></p>
+            <p class="rel">As larvas vivem presas a pedras e folhas em água corrente. <a href="artigos/borrachudo-agua-corrente.html">Saiba mais</a></p>
           </div>
         </article>
       </div>
@@ -377,14 +389,16 @@
       <a href="#laboratorio">O laboratório</a>
       <a href="#estudamos">O que estudamos</a>
       <a href="noticias.html">Notícias</a>
+      <a href="artigos.html">Artigos</a>
       <a href="#imprensa">Na imprensa</a>
       <a href="#contato">Contato</a>
+      <a href="trabalhe-conosco.html">Trabalhe conosco</a>
       <a href="https://www.instagram.com/buglabsc/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://buglab-adm.web.app/#dashboard" target="_blank" rel="noopener">Acesso da equipe</a>
     </nav>
   </div>
 </footer>
 
-<script src="js/site.js?v=0.9" defer></script>
+<script src="js/site.js?v=1.1" defer></script>
 </body>
 </html>
