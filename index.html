@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=1.5">
+<link rel="stylesheet" href="css/site.css?v=1.6">
 <script>(function(){var d=document.documentElement,t;d.classList.add('js');try{t=sessionStorage.getItem('buglab-tema')}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
 </head>
 <body>
@@ -348,36 +348,13 @@
       <p class="eyebrow">Contato</p>
       <h2 id="h-cont">Vamos conversar sobre o seu projeto.</h2>
       <p class="lead" style="margin-top:20px">Para propostas de ensaio, parcerias de pesquisa ou dúvidas sobre o laboratório, fale com a equipe do BugLab.</p>
-      <form class="contact-form" id="form-contato" novalidate aria-label="Formulário de contato">
-        <div class="f-errors" role="alert" tabindex="-1" hidden></div>
-        <div class="f-row two">
-          <div class="f"><label for="c-nome">Nome <span class="req" aria-hidden="true">*</span></label><input id="c-nome" name="Nome" autocomplete="name" required></div>
-          <div class="f"><label for="c-email">E-mail <span class="req" aria-hidden="true">*</span></label><input id="c-email" name="E-mail" type="email" autocomplete="email" required></div>
-        </div>
-        <div class="f-row two">
-          <div class="f"><label for="c-org">Instituição ou empresa <span class="opt">(opcional)</span></label><input id="c-org" name="Instituição/empresa" autocomplete="organization"></div>
-          <div class="f"><label for="c-assunto">Assunto <span class="req" aria-hidden="true">*</span></label>
-            <select id="c-assunto" name="Assunto" required><option value="">Selecione</option><option>Proposta de ensaio</option><option>Parceria de pesquisa</option><option>Visita ou atividade educativa</option><option>Imprensa</option><option>Outro assunto</option></select></div>
-        </div>
-        <div class="f-row">
-          <div class="f"><label for="c-msg">Mensagem <span class="req" aria-hidden="true">*</span></label><textarea id="c-msg" name="Mensagem" rows="5" minlength="20" maxlength="1500" required></textarea></div>
-        </div>
-        <div class="f-actions">
-          <button class="btn btn-primary" type="submit">Enviar mensagem</button>
-          <p class="hint">Abre seu programa de e-mail com a mensagem pronta para contato@buglab.com.br.</p>
-        </div>
-        <div class="f-done" hidden tabindex="-1">
-          <h3>Sua mensagem está pronta</h3>
-          <p>Confira o e-mail que abriu e clique em enviar. Se ele não abriu, escreva para <b>contato@buglab.com.br</b>.</p>
-          <div class="f-done-actions"><a class="btn btn-ghost" data-mailto href="mailto:contato@buglab.com.br">Abrir o e-mail de novo</a></div>
-        </div>
-      </form>
+      <a class="btn btn-primary contact-cta" href="fale-conosco.html">Escrever para o laboratório</a>
     </div>
     <div class="channels">
       <div><b>E-mail</b><span><a href="mailto:contato@buglab.com.br">contato@buglab.com.br</a> <span class="pend">em ativação</span></span></div>
       <div><b>Instagram</b><span><a href="https://www.instagram.com/buglabsc/" target="_blank" rel="noopener">@buglabsc</a></span></div>
       <div><b>Local</b><span><address>Nório Nanotecnologia<br>Av. Edgar Nelson Meister, 1242, sala 10<br>Inovaparq · Joinville (SC)<br>CEP 89219-501</address></span></div>
-      <div><b>Formulário</b><span><a href="#form-contato">Escreva pelo formulário desta seção</a>; a mensagem segue pelo seu e-mail.</span></div>
+      <div><b>Formulário</b><span><a href="fale-conosco.html">Formulário de contato</a></span></div>
     </div>
   </div>
 </section>

@@ -669,3 +669,10 @@ h2{font-size:clamp(30px,min(3.6vw,7.2vh),52px)}
 .channels address{font-style:normal;line-height:1.55}
 @media (max-width:1100px) and (min-width:621px){.contact-form .f-row.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .contact .channels{align-self:start;align-content:start}
+/* Fale conosco (página própria) e chamada no Início */
+.apply .contact-form{margin-top:0}
+.apply .contact-form>h2{font-size:clamp(24px,2.4vw,32px);margin:0 0 var(--s5)}
+.apply-side .channels{margin-bottom:var(--s5)}
+.apply-side .channels div{grid-template-columns:110px 1fr;font-size:15px}
+.contact-cta{margin-top:var(--s6)}
+@media (max-width:899px){.apply-grid .contact-form{order:-1}}
