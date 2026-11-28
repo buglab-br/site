@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -46,38 +47,46 @@
 
   <section class="hero" aria-labelledby="h-hero">
     <div class="wrap">
-      <div>
-        <p class="eyebrow">Laboratório de entomologia · Joinville (SC)</p>
-        <h1 class="display" id="h-hero">Pesquisa que protege.</h1>
-        <p class="lead">O BugLab cria e estuda insetos de importância em saúde (Aedes, maruim, mosquito-palha e borrachudo) e testa soluções em todas as fases de vida, do ovo ao adulto.</p>
-        <div class="actions">
+      <div class="hero-text">
+        <p class="eyebrow reveal">Laboratório de entomologia · Joinville (SC)</p>
+        <h1 class="display reveal" style="--d:.08s" id="h-hero">Pesquisa que protege.</h1>
+        <p class="lead reveal" style="--d:.16s">O BugLab cria e estuda insetos de importância em saúde (Aedes, maruim, mosquito-palha e borrachudo) e testa soluções em todas as fases de vida, do ovo ao adulto.</p>
+        <div class="actions reveal" style="--d:.24s">
           <a class="btn btn-primary" href="#contato">Fale com o laboratório</a>
           <a class="btn btn-ghost" href="#estudamos">O que estudamos</a>
         </div>
-        <p class="hero-place"><span>Univille + Nório Nanotecnologia <span class="pend">confirmar redação</span></span></p>
+        <p class="hero-place reveal" style="--d:.32s"><span>Univille + Nório Nanotecnologia <span class="pend">confirmar redação</span></span></p>
       </div>
+      <figure class="specimen reveal" style="--d:.2s">
+        <div class="specimen-head"><span>Espécime 01 / 04</span><span>Culicidae</span></div>
+        <div class="specimen-img"><img src="img/insetos/aedes.jpg" alt="Mosquito Aedes aegypti adulto visto de lado: corpo escuro com listras e pernas com anéis brancos." width="1000" height="1000"></div>
+        <figcaption class="specimen-cap"><i>Aedes aegypti</i><span>Imagem ilustrativa</span></figcaption>
+        <span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span>
+      </figure>
+    </div>
+  </section>
 
-      <aside class="cycle" aria-labelledby="h-ciclo">
-        <p class="cycle-title" id="h-ciclo"><img src="img/buglab-simbolo.png" alt="" width="26" height="25">O ciclo que o insetário acompanha</p>
-        <ol>
-          <li><span class="n">01</span><div><strong>Ovo</strong><span>Placas de ovos, contagem e eclosão.</span></div></li>
-          <li><span class="n">02</span><div><strong>Larva</strong><span>Desenvolvimento na água e alimentação diária.</span></div></li>
-          <li><span class="n">03</span><div><strong>Pupa</strong><span>Fase sem alimentação, até a emergência do adulto.</span></div></li>
-          <li><span class="n">04</span><div><strong>Adulto</strong><span>Gaiolas, alimentação e postura de novos ovos.</span></div></li>
-        </ol>
-        <p class="cycle-foot">Cada etapa é registrada pela equipe na plataforma do BugLab.</p>
-      </aside>
+  <section class="cycle-strip" aria-labelledby="h-ciclo">
+    <div class="wrap">
+      <p class="cycle-title" id="h-ciclo"><img src="img/buglab-simbolo.png" alt="" width="26" height="25">O ciclo que o insetário acompanha</p>
+      <ol class="cycle-steps reveal">
+        <li><span class="n">01</span><strong>Ovo</strong><span>Placas de ovos, contagem e eclosão.</span></li>
+        <li><span class="n">02</span><strong>Larva</strong><span>Desenvolvimento na água e alimentação diária.</span></li>
+        <li><span class="n">03</span><strong>Pupa</strong><span>Fase sem alimentação, até a emergência do adulto.</span></li>
+        <li><span class="n">04</span><strong>Adulto</strong><span>Gaiolas, alimentação e postura de novos ovos.</span></li>
+      </ol>
+      <p class="cycle-foot">Cada etapa é registrada pela equipe na plataforma do BugLab.</p>
     </div>
   </section>
 
   <section class="band" aria-labelledby="h-porque">
     <div class="wrap">
-      <div>
-        <p class="stat-n">80<small> mil</small></p>
+      <div class="reveal">
+        <p class="stat-n"><span data-count="80">80</span><small> mil</small></p>
         <p class="stat-l">casos de dengue em Joinville em 2024.</p>
         <p class="stat-src">Fonte: Secretaria Municipal de Saúde de Joinville <span class="pend">inserir link</span></p>
       </div>
-      <div>
+      <div class="reveal" style="--d:.12s">
         <img class="mark-w" src="img/buglab-simbolo.png" alt="" width="56" height="53">
         <h2 class="band-quote" id="h-porque">Nem todo mosquito transmite doenças. <em>Mas todo foco merece atenção.</em></h2>
         <p>Identificar o inseto é o primeiro passo para interromper o ciclo de transmissão. No laboratório, cada detalhe ajuda a entender o vetor e a orientar ações de controle.</p>
@@ -85,9 +94,57 @@
     </div>
   </section>
 
-  <section class="sec" id="laboratorio" aria-labelledby="h-lab">
+  <section class="sec" id="estudamos" aria-labelledby="h-est">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><p class="eyebrow">O que estudamos</p><h2 id="h-est">Quatro grupos de insetos, todas as fases de vida.</h2></div>
+        <p>São insetos pequenos e muitas vezes confundidos entre si. Reconhecer cada um muda a forma de prevenir.</p>
+      </div>
+      <div class="species">
+        <article class="sp reveal">
+          <div class="sp-img"><img src="img/insetos/aedes.jpg" alt="Aedes aegypti adulto, de corpo escuro com listras brancas." width="1000" height="1000" loading="lazy"></div>
+          <div class="sp-body">
+            <span class="code">01 · Culicídeo</span>
+            <h3>Aedes</h3>
+            <span class="sci">Aedes aegypti</span>
+            <p class="rel">Mosquito da dengue, comum em recipientes com água parada nos quintais.</p>
+          </div>
+        </article>
+        <article class="sp reveal" style="--d:.08s">
+          <div class="sp-img"><img src="img/insetos/maruim.jpg" alt="Maruim adulto visto de lado, com asas manchadas de claro e escuro." width="1000" height="666" loading="lazy"></div>
+          <div class="sp-body">
+            <span class="code">02 · Ceratopogonídeo</span>
+            <h3>Maruim</h3>
+            <span class="sci">Culicoides paraensis</span>
+            <p class="rel">Principal transmissor da febre do Oropouche. <a href="noticias.html">Como reconhecer</a></p>
+          </div>
+        </article>
+        <article class="sp reveal" style="--d:.16s">
+          <div class="sp-img"><img src="img/insetos/mosquito-palha.jpg" alt="Mosquito-palha adulto, inseto claro e piloso com asas eretas." width="1000" height="1000" loading="lazy"></div>
+          <div class="sp-body">
+            <span class="code">03 · Flebotomíneo</span>
+            <h3>Mosquito-palha</h3>
+            <span class="sci">Phlebotominae</span>
+            <p class="rel">Inseto pequeno, de voo curto e saltitante. <span class="pend">revisar texto</span></p>
+          </div>
+        </article>
+        <article class="sp reveal" style="--d:.24s">
+          <div class="sp-img"><img src="img/insetos/borrachudo.jpg" alt="Borrachudo adulto, inseto escuro e robusto de asas transparentes." width="1000" height="1000" loading="lazy"></div>
+          <div class="sp-body">
+            <span class="code">04 · Simulídeo</span>
+            <h3>Borrachudo</h3>
+            <span class="sci">Simuliidae</span>
+            <p class="rel">Larvas se desenvolvem em água corrente. <span class="pend">revisar texto</span></p>
+          </div>
+        </article>
+      </div>
+      <p class="sp-note">Imagens ilustrativas. As descrições curtas de cada grupo serão revisadas pela equipe científica antes da publicação.</p>
+    </div>
+  </section>
+
+  <section class="sec sec-tint" id="laboratorio" aria-labelledby="h-lab">
     <div class="wrap lab">
-      <div>
+      <div class="reveal">
         <p class="eyebrow">O laboratório</p>
         <h2 id="h-lab">Um insetário para entender o vetor de perto.</h2>
         <p class="lead" style="margin-top:24px">O BugLab mantém criações de mosquitos em gaiolas e de larvas em laboratório. A equipe registra diariamente a alimentação, o manejo e o desenvolvimento de cada lote.</p>
@@ -99,71 +156,37 @@
           <li><b>Equipe</b><span>Pesquisadores e colaboradores do insetário <span class="pend">nomes com autorização</span></span></li>
         </ul>
       </div>
-      <div class="photo-slot" role="img" aria-label="Espaço reservado para foto do insetário">
+      <div class="photo-slot reveal" style="--d:.12s" role="img" aria-label="Espaço reservado para foto do insetário">
         <b>Foto do insetário</b>
         Espaço para uma fotografia real e autorizada das gaiolas ou da bancada, com crédito. <span class="pend">enviar foto</span>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="estudamos" aria-labelledby="h-est" style="padding-top:0">
+  <section class="sec" aria-labelledby="h-aud">
     <div class="wrap">
-      <div class="sec-head">
-        <div><p class="eyebrow">O que estudamos</p><h2 id="h-est">Quatro grupos de insetos, todas as fases de vida.</h2></div>
-        <p>São insetos pequenos e muitas vezes confundidos entre si. Reconhecer cada um muda a forma de prevenir.</p>
+      <div class="sec-head reveal">
+        <div><p class="eyebrow">Para quem é o BugLab</p><h2 id="h-aud">Três caminhos de entrada.</h2></div>
+        <p>Pesquisa aplicada, educação científica e a rotina da equipe do insetário.</p>
       </div>
-      <div class="species">
-        <article class="sp">
-          <span class="code">01 · CULICÍDEO</span>
-          <h3>Aedes</h3>
-          <span class="sci">Aedes aegypti</span>
-          <p class="rel">Mosquito da dengue, comum em recipientes com água parada nos quintais.</p>
-        </article>
-        <article class="sp">
-          <span class="code">02 · CERATOPOGONÍDEO</span>
-          <h3>Maruim</h3>
-          <span class="sci">Culicoides paraensis</span>
-          <p class="rel">Principal transmissor da febre do Oropouche. <a href="noticias.html">Como reconhecer</a></p>
-        </article>
-        <article class="sp">
-          <span class="code">03 · FLEBOTOMÍNEO</span>
-          <h3>Mosquito-palha</h3>
-          <span class="sci">Phlebotominae</span>
-          <p class="rel">Inseto pequeno, de voo curto e saltitante. <span class="pend">revisar texto</span></p>
-        </article>
-        <article class="sp">
-          <span class="code">04 · SIMULÍDEO</span>
-          <h3>Borrachudo</h3>
-          <span class="sci">Simuliidae</span>
-          <p class="rel">Larvas se desenvolvem em água corrente. <span class="pend">revisar texto</span></p>
-        </article>
-      </div>
-      <p class="sp-note">As descrições curtas de cada grupo serão revisadas pela equipe científica antes da publicação.</p>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="h-aud" style="padding-top:0">
-    <div class="wrap">
-      <p class="eyebrow">Para quem é o BugLab</p>
-      <h2 id="h-aud" style="margin-bottom:32px">Três caminhos de entrada.</h2>
       <div class="aud">
-        <article>
-          <span class="k">PESQUISA E PARCERIAS</span>
+        <article class="reveal">
+          <span class="k">01 · Pesquisa e parcerias</span>
           <h3>Pesquisadores e empresas</h3>
           <p>Ensaios com insetos criados em laboratório, em diferentes fases de vida, para avaliar soluções de monitoramento e controle.</p>
-          <a href="#contato">Propor um ensaio ou parceria →</a>
+          <a href="#contato">Propor um ensaio ou parceria <span aria-hidden="true">→</span></a>
         </article>
-        <article>
-          <span class="k">EDUCAÇÃO CIENTÍFICA</span>
+        <article class="reveal" style="--d:.08s">
+          <span class="k">02 · Educação científica</span>
           <h3>Educadores e escolas</h3>
           <p>Matérias para reconhecer insetos e entender a prevenção, com fontes indicadas em cada texto, prontas para levar à sala de aula.</p>
-          <a href="noticias.html">Ler as matérias →</a>
+          <a href="noticias.html">Ler as matérias <span aria-hidden="true">→</span></a>
         </article>
-        <article>
-          <span class="k">EQUIPE</span>
+        <article class="reveal" style="--d:.16s">
+          <span class="k">03 · Equipe</span>
           <h3>Equipe do insetário</h3>
           <p>Registro diário, calendário e relatórios da criação na plataforma do BugLab. O acesso é restrito à equipe.</p>
-          <a href="plataforma/">Entrar na plataforma →</a>
+          <a href="plataforma/">Entrar na plataforma <span aria-hidden="true">→</span></a>
         </article>
       </div>
     </div>
@@ -171,12 +194,12 @@
 
   <section class="sec" id="noticias" aria-labelledby="h-news" style="padding-top:0">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <div><p class="eyebrow">Notícias e blog</p><h2 id="h-news">Do laboratório para o seu quintal.</h2></div>
         <p>Explicadores, notícias e bastidores, sempre com as fontes indicadas no próprio texto.</p>
       </div>
       <div class="news">
-        <a class="card" href="noticias.html">
+        <a class="card reveal" href="noticias.html">
           <div class="fig"><img src="img/ms-svsa_ilustracao-culicoides-paraensis_1280x590.jpg" alt="Ilustração científica do maruim visto de lado: inseto pequeno de olhos escuros, asas transparentes com manchas e pernas com faixas claras." loading="lazy" width="1280" height="590"></div>
           <div class="body">
             <div class="meta"><span class="tag">Insetos de importância em saúde</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
@@ -185,7 +208,7 @@
             <span class="credit">Ilustração: Ademildo Mendes/SVSA/Ministério da Saúde (CC BY-ND 3.0)</span>
           </div>
         </a>
-        <div class="empty">
+        <div class="empty reveal" style="--d:.1s">
           <h3>Próximas matérias</h3>
           <p>As novas matérias da redação entram aqui conforme forem aprovadas e publicadas.</p>
           <a class="btn btn-ghost btn-sm" href="noticias.html" style="align-self:flex-start">Ver todas as notícias</a>
@@ -194,9 +217,9 @@
     </div>
   </section>
 
-  <section class="sec" id="plataforma" aria-labelledby="h-plat" style="padding-top:0">
+  <section class="sec sec-tint" id="plataforma" aria-labelledby="h-plat">
     <div class="wrap platform">
-      <div>
+      <div class="reveal">
         <p class="eyebrow">Plataforma BugLab</p>
         <h2 id="h-plat">A rotina do insetário, registrada.</h2>
         <ul class="feat">
@@ -208,8 +231,45 @@
         <a class="btn btn-primary" href="plataforma/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg>Acesso da equipe</a>
         <p class="access-note">Não há cadastro aberto: as contas são criadas pela coordenação do laboratório.</p>
       </div>
-      <figure style="margin:0">
-        <div class="shot"><img src="img/plataforma-painel.jpg" alt="Tela da plataforma BugLab com a visão geral do laboratório: atividades do dia, conversão entre estágios de ovo a adulto, adultos por sexo e rotina de hoje." loading="lazy" width="1400" height="875"></div>
+      <figure class="app-fig reveal" style="--d:.12s">
+        <div class="app" role="img" aria-label="Tela conceitual da plataforma BugLab: visão geral do laboratório com atividades do dia, conversão entre estágios de ovo a adulto, adultos por sexo e emergência de adultos por dia. Dados ilustrativos.">
+          <div class="app-bar" aria-hidden="true"><i></i><i></i><i></i><span>buglab.com.br/plataforma</span></div>
+          <div class="app-body" aria-hidden="true">
+            <aside class="app-side">
+              <div class="app-logo"><img src="img/buglab-simbolo.png" alt="" width="28" height="27"><span class="wordmark"><b>BUG</b><i>lab</i></span></div>
+              <ul><li class="on">Dashboard</li><li>Calendário</li><li>Registro diário</li><li>Registro da criação</li><li>Agendamentos</li><li>Escala da equipe</li></ul>
+            </aside>
+            <div class="app-main">
+              <div class="app-head"><div><small>Administração / Dashboard</small><b>Visão geral do laboratório</b></div><span class="app-date">26 out 2026</span></div>
+              <div class="kpis">
+                <div><b>18</b><span>Atividades do dia</span></div>
+                <div class="ok"><b>12</b><span>Concluídas</span></div>
+                <div class="wa"><b>4</b><span>Pendentes</span></div>
+                <div class="er"><b>2</b><span>Atrasadas</span></div>
+              </div>
+              <div class="app-grid">
+                <div class="panel">
+                  <p class="p-t">Conversão entre estágios <small>Lote L-026</small></p>
+                  <ul class="hbars">
+                    <li><span>Ovos</span><i style="--w:100%"></i><em>1.000</em></li>
+                    <li><span>Larvas</span><i style="--w:80%"></i><em>800</em></li>
+                    <li><span>Pupas</span><i style="--w:72%"></i><em>720</em></li>
+                    <li><span>Adultos</span><i style="--w:64.8%"></i><em>648</em></li>
+                  </ul>
+                </div>
+                <div class="panel">
+                  <p class="p-t">Adultos por sexo</p>
+                  <div class="donut"><div><b>648</b><span>adultos</span></div></div>
+                  <p class="legend"><span class="f">Fêmeas 52,2%</span><span class="m">Machos 47,8%</span></p>
+                </div>
+                <div class="panel wide">
+                  <p class="p-t">Emergência de adultos por dia</p>
+                  <div class="cols"><i style="--h:57%"><em>80</em></i><i style="--h:86%"><em>120</em></i><i style="--h:100%"><em>140</em></i><i style="--h:71%"><em>100</em></i><i style="--h:64%"><em>90</em></i><i style="--h:50%"><em>70</em></i><i style="--h:34%"><em>48</em></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
         <figcaption class="shot-cap">Tela conceitual da plataforma, com dados ilustrativos.</figcaption>
       </figure>
     </div>
@@ -271,10 +331,6 @@
   </div>
 </footer>
 
-<script>
-  const b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
-  b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Fechar':'Menu';});
-  m.addEventListener('click',e=>{if(e.target.closest('a')&&m.classList.contains('open')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';}});
-</script>
+<script src="js/site.js" defer></script>
 </body>
 </html>

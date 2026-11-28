@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -45,15 +46,15 @@
 <main id="conteudo">
   <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Quem somos</p>
-      <h1>Quem somos</h1>
-      <p class="lead" style="margin-top:20px">Um laboratório de entomologia em Joinville (SC) dedicado a entender os insetos que afetam a saúde e a testar formas de controlá-los.</p>
+      <p class="eyebrow reveal">Quem somos</p>
+      <h1 class="reveal" style="--d:.08s">Quem somos</h1>
+      <p class="lead reveal" style="margin-top:20px;--d:.16s">Um laboratório de entomologia em Joinville (SC) dedicado a entender os insetos que afetam a saúde e a testar formas de controlá-los.</p>
     </div>
   </header>
 
   <section class="facade" aria-label="Imagem de destaque">
     <div class="wrap">
-      <figure>
+      <figure class="reveal">
         <div class="facade-img"><img src="img/fachada-conceitual-buglab.jpg" alt="Imagem conceitual do projeto da sede do BugLab: prédio térreo moderno ao entardecer, com parede verde e o nome BugLab na fachada, cercado por gramado e palmeiras." width="1280" height="720"></div>
         <figcaption>Imagem conceitual</figcaption>
       </figure>
@@ -65,7 +66,7 @@
       <div>
         <h2 id="h-about">Pesquisa que protege.</h2>
       </div>
-      <div class="about-text">
+      <div class="about-text reveal" style="--d:.1s">
         <p class="lead" style="margin-top:0">O BugLab cria e estuda insetos de importância em saúde (Aedes, maruim, mosquito-palha e borrachudo) e testa soluções de monitoramento e controle em todas as fases de vida, do ovo ao adulto.</p>
         <p>No insetário, a equipe mantém criações próprias e registra diariamente a alimentação, o manejo e o desenvolvimento de cada lote. É assim que cada detalhe ajuda a entender o vetor e a orientar ações de controle.</p>
         <p>O laboratório atua com a Univille e a Nório Nanotecnologia, em Joinville, Santa Catarina. <span class="pend">confirmar redação</span></p>
@@ -76,18 +77,18 @@
   <section class="sec" aria-labelledby="h-pilares" style="padding-top:0">
     <div class="wrap">
       <div class="aud">
-        <article>
+        <article class="reveal" style="--d:0.00s">
           <span class="k">PESQUISA</span>
           <h3>Insetário próprio</h3>
           <p>Criações de mosquitos e larvas em condições controladas, acompanhadas em cada fase de vida.</p>
         </article>
-        <article>
+        <article class="reveal" style="--d:0.08s">
           <span class="k">ENSAIOS</span>
           <h3>Soluções testadas</h3>
           <p>Avaliação de produtos e métodos de monitoramento e controle antes de chegarem a campo.</p>
           <a href="index.html#contato">Propor um ensaio →</a>
         </article>
-        <article>
+        <article class="reveal" style="--d:0.16s">
           <span class="k">EDUCAÇÃO</span>
           <h3>Conhecimento aberto</h3>
           <p>Matérias para reconhecer os insetos e entender a prevenção, sempre com as fontes indicadas.</p>
@@ -137,10 +138,6 @@
   </div>
 </footer>
 
-<script>
-  const b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
-  b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Fechar':'Menu';});
-  m.addEventListener('click',e=>{if(e.target.closest('a')&&m.classList.contains('open')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';}});
-</script>
+<script src="js/site.js" defer></script>
 </body>
 </html>

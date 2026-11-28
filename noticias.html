@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -45,14 +46,14 @@
 <main id="conteudo">
   <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Notícias e blog</p>
-      <h1>Notícias</h1>
-      <p class="lead" style="margin-top:20px">Explicadores, notícias e bastidores do BugLab, com as fontes indicadas no próprio texto.</p>
+      <p class="eyebrow reveal">Notícias e blog</p>
+      <h1 class="reveal" style="--d:.08s">Notícias</h1>
+      <p class="lead reveal" style="margin-top:20px;--d:.16s">Explicadores, notícias e bastidores do BugLab, com as fontes indicadas no próprio texto.</p>
     </div>
   </header>
   <div class="wrap">
     <div class="list">
-      <a class="row" href="index.html#noticias">
+      <a class="row reveal" href="index.html#noticias">
         <div class="fig"><img src="img/ms-svsa_ilustracao-culicoides-paraensis_1280x590.jpg" alt="Ilustração científica do maruim visto de lado: inseto pequeno de olhos escuros, asas transparentes com manchas e pernas com faixas claras." width="1280" height="590"></div>
         <div>
           <div class="meta"><span class="tag">Insetos de importância em saúde</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
@@ -107,10 +108,6 @@
   </div>
 </footer>
 
-<script>
-  const b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
-  b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Fechar':'Menu';});
-  m.addEventListener('click',e=>{if(e.target.closest('a')&&m.classList.contains('open')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';}});
-</script>
+<script src="js/site.js" defer></script>
 </body>
 </html>
