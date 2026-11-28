@@ -21,5 +21,14 @@
   });
   if(calm||!('IntersectionObserver' in window)){els.forEach(e=>{e.classList.add('in');count(e);});return;}
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add('in');count(en.target);io.unobserve(en.target);}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  // o topo aparece sempre ao carregar, sem depender do observador
+  setTimeout(()=>document.querySelectorAll('.hero .reveal').forEach(e=>{e.classList.add('in');io.unobserve(e);}),60);
   els.forEach(e=>io.observe(e));
 })();
+
+// vídeo de fundo do topo: só toca sem "reduzir movimento"; botão de pausa (WCAG 2.2.2)
+(()=>{const v=document.querySelector('.hero-vid'),b=document.querySelector('.hero-vid-btn');if(!v)return;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const set=p=>{if(b){b.setAttribute('aria-pressed',String(p));b.setAttribute('aria-label',p?'Reproduzir vídeo de fundo':'Pausar vídeo de fundo');}};
+if(calm){v.removeAttribute('autoplay');set(true);}else{v.preload='auto';const pr=v.play();if(pr)pr.catch(()=>set(true));}
+if(b)b.addEventListener('click',()=>{if(v.paused){v.play();set(false);}else{v.pause();set(true);}});})();
