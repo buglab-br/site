@@ -5,6 +5,14 @@
     b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Fechar':'Menu';});
     m.addEventListener('click',e=>{if(e.target.closest('a')&&m.classList.contains('open')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';}});
   }
+  // tema claro/escuro: escolha salva no navegador; sem escolha, segue o sistema
+  const d=document.documentElement,tb=document.querySelector('.theme-btn');
+  const saved=()=>{try{return localStorage.getItem('buglab-tema')}catch(e){return null}};
+  const apply=t=>{d.setAttribute('data-theme',t);if(tb)tb.setAttribute('aria-pressed',String(t==='dark'));};
+  apply(d.getAttribute('data-theme')||'light');
+  if(tb)tb.addEventListener('click',()=>{const t=d.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('buglab-tema',t)}catch(e){}});
+  const mq=matchMedia('(prefers-color-scheme: dark)');
+  if(mq.addEventListener)mq.addEventListener('change',e=>{if(!saved())apply(e.matches?'dark':'light');});
   const top=document.querySelector('.top');
   if(top){const f=()=>top.classList.toggle('scrolled',scrollY>8);f();addEventListener('scroll',f,{passive:true});}
 

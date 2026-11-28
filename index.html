@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,500;0,700;0,800;1,300&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/site.css?v=0.3">
+<script>(function(){var d=document.documentElement,t;d.classList.add('js');try{t=localStorage.getItem('buglab-tema')}catch(e){}d.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))})()</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -40,6 +40,10 @@
       <a href="#contato">Contato</a>
       <a class="btn btn-ghost btn-sm" href="plataforma/">Acesso da equipe</a>
     </nav>
+    <button class="theme-btn" type="button" aria-pressed="false" aria-label="Tema escuro" title="Alternar tema claro e escuro">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
   </div>
 </header>
 
@@ -107,7 +111,7 @@
             <span class="code">01 · Culicídeo</span>
             <h3>Aedes</h3>
             <span class="sci">Aedes aegypti</span>
-            <p class="rel">Mosquito da dengue, comum em recipientes com água parada nos quintais.</p>
+            <p class="rel">Mosquito da dengue, comum em recipientes com água parada nos quintais. <a href="noticias/aedes-aegypti-como-reconhecer.html">Como reconhecer</a></p>
           </div>
         </article>
         <article class="sp reveal" style="--d:.08s">
@@ -116,7 +120,7 @@
             <span class="code">02 · Ceratopogonídeo</span>
             <h3>Maruim</h3>
             <span class="sci">Culicoides paraensis</span>
-            <p class="rel">Principal transmissor da febre do Oropouche. <a href="noticias.html">Como reconhecer</a></p>
+            <p class="rel">Principal transmissor da febre do Oropouche. <a href="noticias/maruim-nao-e-aedes-como-reconhecer.html">Como reconhecer</a></p>
           </div>
         </article>
         <article class="sp reveal" style="--d:.16s">
@@ -125,7 +129,7 @@
             <span class="code">03 · Flebotomíneo</span>
             <h3>Mosquito-palha</h3>
             <span class="sci">Phlebotominae</span>
-            <p class="rel">Inseto pequeno, de voo curto e saltitante. <span class="pend">revisar texto</span></p>
+            <p class="rel">Transmite as leishmanioses e se cria em matéria orgânica úmida no solo. <a href="noticias/mosquito-palha-como-reconhecer.html">Como reconhecer</a></p>
           </div>
         </article>
         <article class="sp reveal" style="--d:.24s">
@@ -134,7 +138,7 @@
             <span class="code">04 · Simulídeo</span>
             <h3>Borrachudo</h3>
             <span class="sci">Simuliidae</span>
-            <p class="rel">Larvas se desenvolvem em água corrente. <span class="pend">revisar texto</span></p>
+            <p class="rel">As larvas vivem presas a pedras e folhas em água corrente. <a href="noticias/borrachudo-agua-corrente.html">Saiba mais</a></p>
           </div>
         </article>
       </div>
@@ -198,22 +202,41 @@
         <div><p class="eyebrow">Notícias e blog</p><h2 id="h-news">Do laboratório para o seu quintal.</h2></div>
         <p>Explicadores, notícias e bastidores, sempre com as fontes indicadas no próprio texto.</p>
       </div>
-      <div class="news">
-        <a class="card reveal" href="noticias.html">
-          <div class="fig"><img src="img/ms-svsa_ilustracao-culicoides-paraensis_1280x590.jpg" alt="Ilustração científica do maruim visto de lado: inseto pequeno de olhos escuros, asas transparentes com manchas e pernas com faixas claras." loading="lazy" width="1280" height="590"></div>
+      <div class="news news-4">
+        <a class="card reveal" href="noticias/aedes-aegypti-como-reconhecer.html">
+          <div class="fig"><img src="img/insetos/aedes.jpg" alt="" width="1000" height="1000" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
           <div class="body">
-            <div class="meta"><span class="tag">Insetos de importância em saúde</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
-            <h3>Maruim não é Aedes: como reconhecer o inseto ligado à febre do Oropouche</h3>
-            <p>Bem menor que o mosquito da dengue e com asas pintadas, o <i>Culicoides paraensis</i> se cria em matéria vegetal úmida e pede cuidados de prevenção próprios.</p>
-            <span class="credit">Ilustração: Ademildo Mendes/SVSA/Ministério da Saúde (CC BY-ND 3.0)</span>
+            <div class="meta"><span class="tag">01 · Aedes</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
+            <h3>Aedes aegypti: como reconhecer o mosquito da dengue e por que o ovo é a fase mais difícil de vencer</h3>
+            <p>Marcas brancas, hábito doméstico e ovos que resistem meses no seco: o que saber para reconhecer o Aedes aegypti e cortar o ciclo no quintal.</p>
           </div>
         </a>
-        <div class="empty reveal" style="--d:.1s">
-          <h3>Próximas matérias</h3>
-          <p>As novas matérias da redação entram aqui conforme forem aprovadas e publicadas.</p>
-          <a class="btn btn-ghost btn-sm" href="noticias.html" style="align-self:flex-start">Ver todas as notícias</a>
-        </div>
+        <a class="card reveal" href="noticias/maruim-nao-e-aedes-como-reconhecer.html">
+          <div class="fig"><img src="img/insetos/maruim.jpg" alt="" width="1000" height="666" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
+          <div class="body">
+            <div class="meta"><span class="tag">02 · Maruim</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
+            <h3>Maruim não é Aedes: como reconhecer o inseto ligado à febre do Oropouche</h3>
+            <p>O maruim, principal transmissor do Oropouche, é um inseto de poucos milímetros que costuma ser confundido com o Aedes. Veja como diferenciá-los.</p>
+          </div>
+        </a>
+        <a class="card reveal" href="noticias/mosquito-palha-como-reconhecer.html">
+          <div class="fig"><img src="img/insetos/mosquito-palha.jpg" alt="" width="1000" height="1000" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
+          <div class="body">
+            <div class="meta"><span class="tag">03 · Mosquito-palha</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
+            <h3>Mosquito-palha: como reconhecer o inseto que transmite as leishmanioses</h3>
+            <p>Asa-dura, birigui, tatuquira: o mosquito-palha tem muitos nomes e transmite duas doenças diferentes. Veja como reconhecê-lo e onde ele se cria.</p>
+          </div>
+        </a>
+        <a class="card reveal" href="noticias/borrachudo-agua-corrente.html">
+          <div class="fig"><img src="img/insetos/borrachudo.jpg" alt="" width="1000" height="1000" loading="lazy"><span class="ill">Imagem ilustrativa</span></div>
+          <div class="body">
+            <div class="meta"><span class="tag">04 · Borrachudo</span><span>Explicador</span><span class="pend">rascunho · previsto para 01/12/2026</span></div>
+            <h3>Borrachudo: o inseto que precisa de água corrente para se criar</h3>
+            <p>Ao contrário do mosquito da dengue, o borrachudo se cria em rios e córregos de água corrente. Veja como é o ciclo e por que a mata ciliar importa.</p>
+          </div>
+        </a>
       </div>
+      <div class="all-link reveal"><a class="btn btn-ghost btn-sm" href="noticias.html">Ver todas as notícias</a></div>
     </div>
   </section>
 
@@ -331,6 +354,6 @@
   </div>
 </footer>
 
-<script src="js/site.js" defer></script>
+<script src="js/site.js?v=0.3" defer></script>
 </body>
 </html>
