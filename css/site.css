@@ -223,12 +223,23 @@ h3{font-weight:700;font-size:21px;line-height:1.2}
 .p-label{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
 .partners ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:var(--s4) var(--s6)}
 .partners img{display:block;width:auto;max-width:100%}
-.lg-fapesc{height:52px}.lg-norio{height:34px}.lg-univille{height:30px}.lg-gov{height:36px}.lg-dive{height:44px}.lg-fiocruz{height:30px}
-.lg-missing{font-family:var(--f-display);font-weight:700;font-size:15px;color:var(--fg);display:flex;align-items:center;gap:6px}
+.lg-fapesc{height:52px}.lg-norio{height:34px}.lg-univille{height:30px}.lg-scti{height:40px}.lg-dive{height:44px}.lg-fiocruz{height:30px}
+/* Tema escuro: tokens OFICIAIS do DS buglab (escuro, v1.0.0). --green-deep claro para títulos e --green-night da faixa: PROPOSTOS. */
 @media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121813; --surface:#19211b; --sunk:#151c16; --line:#2b362d; --line-strong:#3d4b40;
+    --fg:#e4ebe4; --muted:#9aaa9d; --accent:#5fb877; --accent-ink:#0d1a10; --accent-soft:#1f3326;
+    --warn:#e39a55; --warn-soft:#33261a;
+    --green-deep:#8fd0a3; --green-night:#17452b; --on-deep:#ffffff; --on-deep-muted:#cfe3d4;
+    color-scheme:dark;
+  }
+  .preview-bar{color:var(--warn);border-bottom-color:var(--line)}
+  .pend{color:var(--warn);border-color:#7a5330}
+  .btn-primary:hover{background:#7cc892;color:var(--accent-ink)}
+  .band{background:var(--green-night)}
+  .shot{box-shadow:0 12px 32px -12px rgba(0,0,0,.6)}
   .partners{background:var(--green-night);border-bottom:0;padding-top:var(--s6)}
   .p-label{color:var(--on-deep-muted)}
-  .partners img:not(.lg-gov){filter:brightness(0) invert(1)}
-  .lg-missing{color:#fff}
+  .partners img:not(.lg-scti){filter:brightness(0) invert(1)} /* SCTI usa arquivo branco próprio (bandeira vazada) */
 }
-@media (max-width:520px){.lg-fapesc{height:44px}.lg-norio{height:28px}.lg-univille{height:26px}.lg-gov{height:30px}.lg-dive{height:38px}.lg-fiocruz{height:24px}}
+@media (max-width:520px){.lg-fapesc{height:44px}.lg-norio{height:28px}.lg-univille{height:26px}.lg-scti{height:32px}.lg-dive{height:38px}.lg-fiocruz{height:24px}}
