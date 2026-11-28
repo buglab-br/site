@@ -432,3 +432,63 @@ a.fn:hover{text-decoration:underline}
 .author-edu,.author-bio{color:var(--muted)}
 .author-links{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);margin-top:var(--s3)!important;font-size:14px!important}
 @media (max-width:520px){.author{padding:var(--s5)}.author-in{grid-template-columns:1fr}.author-photo img,.author-photo .ph{width:96px;height:96px}}
+
+/* utilitário: texto só para leitor de tela */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* notícia em destaque (Início) e cartões com foto */
+.news-feature{margin-bottom:var(--s5)}
+.card.feature{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.card.feature .fig{background:var(--sunk);min-height:340px}
+.card.feature .body{padding:var(--s7) var(--s6);justify-content:center}
+.card.feature h3{font-size:clamp(26px,2.6vw,38px)}
+.card.feature p{font-size:16px}
+.news-4 .card.photo .fig img,.list .row.photo .fig img{object-fit:cover;padding:0}
+
+/* matéria: foto interna e falas provisórias */
+.in-fig{margin:var(--s6) 0}
+.in-fig img{width:100%;height:auto;border-radius:var(--r-lg);border:1px solid var(--line)}
+.in-fig figcaption{font-size:14px;color:var(--muted);margin-top:var(--s2);line-height:1.5}
+.in-fig .credit{font-family:var(--f-mono);font-size:12px;margin-left:6px}
+.post-cover .frame.photo{aspect-ratio:16/9}
+.post-cover .frame.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.quote{margin:var(--s5) 0;padding:var(--s5);border-radius:var(--r-lg)}
+.quote p{margin:0 0 var(--s2)}
+.quote footer{font-weight:600;color:var(--green-deep);font-size:15px}
+.quote footer::before{content:"— "}
+.quote.provisional{border:1.5px dashed #d9a56f;background:var(--warn-soft)}
+.quote.provisional .q-label{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:#7a4310;margin-bottom:var(--s3)}
+:root[data-theme="dark"] .quote.provisional{border-color:#7a5330}
+:root[data-theme="dark"] .quote.provisional .q-label{color:var(--warn)}
+
+/* Na imprensa */
+.press-sec{padding:var(--s8) 0 var(--s9);border-top:1px solid var(--line)}
+.press-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5)}
+.press{display:grid;grid-template-rows:auto 1fr;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;color:var(--fg);transition:border-color .3s,box-shadow .3s}
+.press:hover{border-color:var(--accent);box-shadow:0 24px 40px -30px rgba(27,36,29,.45)}
+.press .fig{aspect-ratio:16/9;background:var(--sunk);overflow:hidden}
+.press .fig img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.press:hover .fig img{transform:scale(1.04)}
+.press .fig.plate{display:grid;place-items:center;background:var(--green-night)}
+.press .fig.plate span{font-family:var(--f-display);font-weight:800;font-size:clamp(26px,2.4vw,34px);color:#fff;letter-spacing:-.01em}
+.press .body{padding:var(--s5);display:flex;flex-direction:column;gap:var(--s3)}
+.press h3{font-size:19px;line-height:1.2;font-weight:800}
+.press p{margin:0;color:var(--muted);font-size:14.5px}
+.press .ext{font-weight:600;font-size:14px;color:var(--accent);margin-top:auto}
+.press:hover .ext{color:var(--green-deep)}
+
+/* Instagram */
+.insta{padding-top:0}
+.ig-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--s6);align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s6) var(--s7)}
+.ig-icon{width:88px;height:88px;border-radius:24px;display:grid;place-items:center;background:var(--accent-soft);color:var(--green-deep)}
+.ig-icon svg{width:48px;height:48px}
+.ig-txt h2{font-size:clamp(26px,2.6vw,36px);margin:0 0 var(--s2)}
+.ig-txt p:not(.eyebrow){margin:0;color:var(--muted);max-width:60ch}
+.ig-txt .eyebrow{margin-bottom:var(--s2)}
+.ig-note{margin:var(--s4) 0 0;font-size:14px;color:var(--muted)}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);margin-top:var(--s5)}
+.ig-grid .instagram-media{min-width:0!important;width:100%!important;margin:0!important}
+
+@media (max-width:1100px){.press-grid,.ig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.feature{grid-template-columns:1fr}.card.feature .fig{min-height:0;aspect-ratio:16/9}.card.feature .body{padding:var(--s6)}}
+@media (max-width:760px){.ig-card{grid-template-columns:1fr;padding:var(--s6);gap:var(--s4)}.ig-icon{width:64px;height:64px;border-radius:18px}.ig-icon svg{width:34px;height:34px}.ig-card .btn{justify-self:start}}
+@media (max-width:620px){.press-grid,.ig-grid{grid-template-columns:1fr}}
